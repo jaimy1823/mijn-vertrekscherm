@@ -2,7 +2,7 @@
 
 Ontwerp je eigen fictieve perronscherm. Stel een rit samen, bepaal de treinindeling en zie je wijzigingen direct in het voorbeeld.
 
-Functies
+### Functies:
 
 Eigen treinnaam, eindbestemming, vertrektijd en tussenstations
 Vertraging in het rood, een aftelling vanaf 10 minuten en de melding "Vertrekt nu"
@@ -19,7 +19,7 @@ Mijn Vertrekscherm is bedoeld voor fictieve schermen en toont geen echte reisinf
 
 Design your own fictional platform screen. Create a journey, set up your train and see your changes instantly in the preview.
 
-Features
+### Features:
 
 Custom train name, destination, departure time and stops
 Delays shown in red, a countdown from 10 minutes and a "Departing now" message
