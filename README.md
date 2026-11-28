@@ -1,5 +1,5 @@
 ## Mijn Vertrekscherm
-<sub>Website: https://jaimy1823.github.io/mijn-vertrektijd/</sub>
+<sub>Website: https://jaimy1823.github.io/mijn-vertrekscherm/</sub>
 
 Ontwerp je eigen fictieve perronscherm. Stel een rit samen, bepaal de treinindeling en zie je wijzigingen direct in het voorbeeld.
 
