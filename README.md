@@ -13,7 +13,7 @@ Ontwerp je eigen fictieve perronscherm. Stel een rit samen, bepaal de treinindel
 - Nederlands, Engels, Duits en Frans
 - Schermen bewaren, automatisch laten wisselen en delen met een code
 
--# Mijn Vertrekscherm is bedoeld voor fictieve schermen en toont geen echte reisinformatie.
+<sub>Mijn Vertrekscherm is bedoeld voor fictieve schermen en toont geen echte reisinformatie.</sub>
 
 ## Mijn Vertrekscherm
 
@@ -30,4 +30,4 @@ Design your own fictional platform screen. Create a journey, set up your train a
 - Dutch, English, German and French
 - Save screens, rotate between them automatically and share them with a code
 
--# Mijn Vertrekscherm is intended for fictional screens and does not provide real travel information.
+<sub>Mijn Vertrekscherm is intended for fictional screens and does not provide real travel information.</sub>
